@@ -1,0 +1,21 @@
+{
+  "name": "Minha Concessionária",
+  "short_name": "Concessionária",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#2c3e50",
+  "theme_color": "#e74c3c",
+  "description": "Solicite cotações e confira os melhores carros!",
+  "icons": [
+    {
+      "src": "icons/kicks.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/kicks.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

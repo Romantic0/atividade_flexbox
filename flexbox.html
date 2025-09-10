@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minha Concessionária</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">Minha Concessionária</div>
+    <ul class="nav-links">
+      <li><a href="#">Início</a></li>
+      <li><a href="#">Carros</a></li>
+      <li><a href="#">Contato</a></li>
+    </ul>
+    <div class="menu-toggle">☰</div>
+  </nav>
+
+ 
+  <section class="hero">
+    <div class="carrosel">
+      <div class="slides">
+        <img src="icons/onix.png" alt="Carro destaque">
+        <img src="icons/sentra.png" alt="Carro destaque">
+        <img src="icons/silverado.png" alt="Carro destaque">
+      </div>
+    </div>
+    <div class="overlay"></div>
+
+    
+    <div class="form-box">
+      <h2>Solicite uma Cotação</h2>
+      <form>
+        <input type="text" placeholder="Nome" required>
+        <input type="email" placeholder="Email" required>
+        <input type="tel" placeholder="Whatsapp" required>
+        <select required>
+          <option value="">Selecione um modelo</option>
+          <option>Kicks</option>
+          <option>Sentra</option>
+          <option>Versa</option>
+          <option>Onix</option>
+          <option>Silverado</option>
+        </select>
+        <button type="submit">Enviar</button>
+      </form>
+    </div>
+  </section>
+
+  
+  <main class="container">
+    <h2 class="header">Nissan</h2>
+    <section class="card">
+      <img src="icons/kicks.png" alt="Nissan Kicks">
+      <p><strong>Nissan Kicks</strong> — R$ 000.000</p>
+    </section>
+    <section class="card">
+      <img src="icons/sentra.png" alt="Nissan Sentra">
+      <p><strong>Nissan Sentra</strong> — R$ 000.000</p>
+    </section>
+    <section class="card">
+      <img src="icons/kicks2.png" alt="Nissan Kicks">
+      <p><strong>Nissan Kicks</strong> — R$ 000.000</p>
+    </section>
+
+    <h2 class="header">Chevrolet</h2>
+    <section class="card">
+      <img src="icons/onix.png" alt="Onix">
+      <p><strong>Chevrolet Onix</strong> — R$ 000.000</p>
+    </section>
+    <section class="card">
+      <img src="icons/cobalt.png" alt="Cobalt">
+      <p><strong>Chevrolet Cobalt</strong> — R$ 000.000</p>
+    </section>
+    <section class="card">
+      <img src="icons/silverado.png" alt="Silverado">
+      <p><strong>Chevrolet Silverado</strong> — R$ 000.000</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 Minha Concessionária. Todos os direitos reservados.</p>
+  </footer>
+
+   <script>
+   
+   if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('service-worker.js')
+    .then(() => console.log('Service Worker registrado!'))
+    .catch(err => console.log('Erro no SW', err));
+}
+  </script>
+
+</body>
+</html>
